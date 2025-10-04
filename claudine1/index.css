@@ -1,0 +1,20 @@
+.inputaka{
+    padding: 0px 50px;
+}
+p{
+    display: flex;
+    justify-content: center;
+}
+label{
+    margin-right: 30px;
+}
+.checkbox label{
+    justify-content: center;
+    margin-left: 50px;
+}
+.radio{
+    padding: 0px 50px;
+}
+.radio label{
+    margin-left: 0px;
+}
